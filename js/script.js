@@ -22,7 +22,7 @@ delayButton.addEventListener("click", () => {
     timeoutId = null;
   }, 2000);
 });
-
+//
 // TODO 2. Запустите setInterval с интервалом 1000 мс.
 // Каждую секунду уменьшайте seconds на 1 и обновляйте secondsText.
 // При достижении 0 остановите интервал через clearInterval().
